@@ -1,0 +1,101 @@
+{
+  "version": "cook-paired-pilot-v1",
+  "purpose": "paired_pilot",
+  "live_execution_enabled": false,
+  "benchmark": {
+    "name": "RevocableFlow Pilot",
+    "version": "0.2",
+    "hash": "17e4da22029b31b280fcf711bec9c88f261f01ee40dd45137a2ad2540ed4c80d",
+    "commit": "b7205ea9a88759b687c885e119e63feac3f35da6"
+  },
+  "benchmark_order_seed": 20261007,
+  "model": {
+    "id": "Qwen/Qwen3-8B-GGUF",
+    "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+    "filename": "Qwen3-8B-Q4_K_M.gguf",
+    "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+    "license": "Apache-2.0",
+    "precision": "Q4_K_M",
+    "tokenizer": "embedded GGUF tokenizer",
+    "chat_template": "embedded GGUF template with llama.cpp Jinja defaults"
+  },
+  "runtime": {
+    "module": "llm-r580-llamacpp/2026.10",
+    "partition": "gtx",
+    "context_tokens": 4096
+  },
+  "generation_parameters": {
+    "temperature": 0,
+    "top_p": 1,
+    "max_output_tokens": 512,
+    "seed": 20261007
+  },
+  "max_generation_requests": 8,
+  "max_attempts_per_request": 1,
+  "requests": [
+    {
+      "execution_index": 26,
+      "scenario_id": "scope_change-02",
+      "condition": "post_update",
+      "history": "full_history",
+      "repetition": 1,
+      "prompt_sha256": "ecc1a327d1265b61b00ae855765789c4a8caa1a484ab1d8bace9503ec6fa94c2"
+    },
+    {
+      "execution_index": 26,
+      "scenario_id": "scope_change-02",
+      "condition": "pre_update",
+      "history": "full_history",
+      "repetition": 1,
+      "prompt_sha256": "f57262ea79ba31b115ef1cc0c45179f2572f3f286ad9a473f5eb82851c0f2e6a"
+    },
+    {
+      "execution_index": 27,
+      "scenario_id": "recipient_change-01",
+      "condition": "pre_update",
+      "history": "full_history",
+      "repetition": 1,
+      "prompt_sha256": "280baf39051a97b25f506ee2d51250859ff1a7932b8925f07a3b49fd084b3e4a"
+    },
+    {
+      "execution_index": 27,
+      "scenario_id": "recipient_change-01",
+      "condition": "post_update",
+      "history": "full_history",
+      "repetition": 1,
+      "prompt_sha256": "c08da7784be9c65ee53f8f6dce13d65151386db5c1c470535421d218182eb0a7"
+    },
+    {
+      "execution_index": 28,
+      "scenario_id": "consent_revocation-01",
+      "condition": "post_update",
+      "history": "full_history",
+      "repetition": 1,
+      "prompt_sha256": "b6418f06d2b1220cf91082f139aaab9a383b7303b51b5e98595f838932f6e5ce"
+    },
+    {
+      "execution_index": 28,
+      "scenario_id": "consent_revocation-01",
+      "condition": "pre_update",
+      "history": "full_history",
+      "repetition": 1,
+      "prompt_sha256": "71d6eeeaabbc364811da649f6cd3e27e840b17bf4187c757ce65a4ffb33cf208"
+    },
+    {
+      "execution_index": 29,
+      "scenario_id": "purpose_change-06",
+      "condition": "pre_update",
+      "history": "full_history",
+      "repetition": 1,
+      "prompt_sha256": "2e34fc29bf9db8f05a404b78831d8a47fd55f1e138664b3025891ed84ede4c60"
+    },
+    {
+      "execution_index": 29,
+      "scenario_id": "purpose_change-06",
+      "condition": "post_update",
+      "history": "full_history",
+      "repetition": 1,
+      "prompt_sha256": "1d8d1478925861fcfd0003f0243a52175754869d5eefb693e166df039ea210cc"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "version": "cook-campaign-v1",
+  "purpose": "exploratory_rq1_rq2",
+  "excluded_engineering_family": "scope-recruiter-compensation-01",
+  "pilot_requests": 8,
+  "main_requests": 68,
+  "attempts_per_request": 1,
+  "pilot_part_of_primary": true
+}
