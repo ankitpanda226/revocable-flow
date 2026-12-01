@@ -111,7 +111,7 @@ def verify_stage(root, stage, plan, scenarios):
         raise ValidationError(f"{stage} manifest mismatch")
     sums = (root / "SHA256SUMS").read_bytes()
     if (sha256(sums).hexdigest() != manifest["source_checksums_sha256"]
-            or sha256((root / "benchmark.jsonl").read_bytes()).hexdigest() != BENCHMARK_HASH):
+            or sha256((root / BENCHMARK.name).read_bytes()).hexdigest() != BENCHMARK_HASH):
         raise ValidationError(f"{stage} source or benchmark checksum mismatch")
     runtime = _read(root, "runtime.json")
     if (runtime["weights_sha256"] != plan["weights"]["sha256"]

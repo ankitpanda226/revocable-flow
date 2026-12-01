@@ -44,7 +44,7 @@ class CookCampaignTests(unittest.TestCase):
         root.mkdir()
         sums = b"fixture-source-checksums\n"
         (root / "SHA256SUMS").write_bytes(sums)
-        (root / "benchmark.jsonl").write_bytes(campaign.BENCHMARK.read_bytes())
+        (root / campaign.BENCHMARK.name).write_bytes(campaign.BENCHMARK.read_bytes())
         job_id = "41" if stage == "pilot" else "42"
         manifest = {
             "stage": stage, "plan": self.plan, "plan_hash": _digest(self.plan),
